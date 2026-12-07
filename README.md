@@ -10,15 +10,21 @@ A Codex Skill for turning a one-line topic into a weekly-report poster: visual d
 
 ## Try it
 
-Place the folder named `create-weekly-poster` in your Codex skills directory and invoke `$create-weekly-poster`. Examples:
+Install the skill inside this repository, not the repository wrapper. On macOS or Linux:
+
+```sh
+git clone https://github.com/juilin/weekly-poster.git
+mkdir -p ~/.agents/skills
+cp -R weekly-poster/create-weekly-poster ~/.agents/skills/
+```
+
+If you already installed it, update that existing copy instead of installing another one. Open a fresh Codex session and select `$create-weekly-poster`. For project-only use, copy it under the project's `.agents/skills/` instead. Examples:
 
 - `$create-weekly-poster 這週用紙雕風的天文台，文字是「CV週報完成」。`
 - `$create-weekly-poster 沒想法，先提三個。`
 - `$create-weekly-poster 只評論這張圖，先別生圖。`
 
 Image generation and reference editing depend on the current environment. If unavailable, the skill delivers prompts and states that it did not generate an image. This repository contains reusable instructions and original demo material, not personal posters, logos or third-party characters.
-
-See [examples/checks.md](examples/checks.md) for manual acceptance cases.
 
 ## License
 
